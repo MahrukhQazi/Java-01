@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+/* header */
+
+header {
+  background-color: gold;
+  color: white;
+  text-align: center;
+  padding: 10px 20px;
+}
+header img {
+  height: 30px;
+  width: 40px;
+}
+/* introduction Section */
+.hs {
+  height: 100vh;
+  background-image: url(https://static.vecteezy.com/system/resources/previews/010/054/307/non_2x/elegant-golden-stage-diagonal-glowing-with-lighting-effect-sparkle-on-black-background-template-premium-award-design-free-vector.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hc{
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 12px;
+  transition: all 1s ease;
+}
+.hc:hover{
+    background-color: aqua;
+    color: black;
+}
+.hc h1 {
+  font-size: 40px;
+  margin-bottom: 10px; 
+}
+
+.hc p {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+/* queston */
+.qs {
+  min-height: 100vh;
+  background-image: url(https://img.freepik.com/premium-psd/colorful-light-beams-effect-transparent-background_999419-2703.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 60px;
+}
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  width: 100%;
+}
+.center {
+  justify-content: center;
+}
+.q {
+  width: 220px;
+  background-color: coral;
+  color: white;
+
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 500;
+   transition: all 1s ease;
+   cursor: pointer;
+}
+.q:hover{
+  background-color: purple;
+  color: black;
+}
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: gold;
+  color: white;
+  margin-top: 30px;
+}
